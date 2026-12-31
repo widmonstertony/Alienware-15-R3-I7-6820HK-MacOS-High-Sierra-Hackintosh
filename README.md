@@ -10,3 +10,10 @@ Drive: Samsung 970 EVO
 Sounds：alc298
 Network：killer 1535 (replaced to dw1560-bcm94352z )
 Display: 4K (3820x2160)
+
+
+## Software license
+
+Original configuration, scripts and documentation by widmonstertony may be used, modified and distributed commercially under the [MIT License](LICENSE). Keep the copyright and permission notice in all copies or substantial portions of the software.
+
+Third-party material, including bootloaders, kexts, firmware, drivers, binaries, patches and artwork, remains under its own terms. Keep all upstream notices.
